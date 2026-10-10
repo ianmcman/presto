@@ -1,8 +1,8 @@
 ---
 gsd_state_version: 1.0
-milestone: v1.0
-milestone_name: milestone
-status: milestone_complete
+milestone: v1.1
+milestone_name: Hardening
+status: defining_requirements
 stopped_at: v1.0 milestone archived
 last_updated: "2026-10-09T04:03:33.388Z"
 progress:
@@ -23,7 +23,10 @@ See: .planning/PROJECT.md (updated 2026-10-09)
 
 ## Current Position
 
-Milestone v1.0 shipped 2026-10-09. All 7 phases complete. Next: /gsd:new-milestone.
+Phase: Not started (defining requirements)
+Plan: —
+Status: Defining requirements
+Last activity: 2026-10-09 — Milestone v1.1 started
 
 ## Performance Metrics
 

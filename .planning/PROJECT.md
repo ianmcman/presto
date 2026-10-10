@@ -8,6 +8,16 @@ A native, lightweight Apple Music desktop client for Linux (primary), with macOS
 
 Full-catalog Apple Music playback and library browsing from a fast native Linux UI, without an Apple Developer account.
 
+## Current Milestone: v1.1 Hardening
+
+**Goal:** Clean up lint debt and close the v1.0 verification gaps before any publishing.
+
+**Target features:**
+- Clippy clean workspace
+- Offline first-run behavior verified
+- PKGBUILD rebuilt on a second machine
+- Milestone audit of v1.0 outcomes
+
 ## Requirements
 
 ### Validated
@@ -23,11 +33,12 @@ Full-catalog Apple Music playback and library browsing from a fast native Linux 
 
 ### Active
 
-- [ ] Publish to the AUR
 - [ ] AppImage and Flatpak packaging (blocked or deferred per `docs/DISTRIBUTION.md`)
 - [ ] Lyrics, if the web player exposes them
 - [ ] Re-check Apple, Flathub and castlabs terms against the live pages
+- [ ] Clippy clean workspace (about 60 warnings)
 - [ ] Offline first-run behavior verified (v1.0 checklist item 7)
+- [ ] PKGBUILD rebuilt on a second machine
 
 ### Out of Scope
 
@@ -38,6 +49,7 @@ Full-catalog Apple Music playback and library browsing from a fast native Linux 
 - WebKitGTK/wry as the engine — cannot run Widevine
 - macOS/Windows support in v1 — nice-to-have later
 - Public distribution in v1 — personal use first; blockers get flagged
+- Publishing to the AUR — user wants improvements first (v1.1)
 
 ## Context
 
@@ -94,4 +106,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-10-09 after v1.0 milestone*
+*Last updated: 2026-10-09 after v1.1 milestone start*
